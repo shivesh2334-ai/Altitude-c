@@ -4,3 +4,18 @@
 .weather-card{margin:20px 0;padding:16px;border:1px solid #2b4038;border-radius:15px;background:#07110f}.weather-head{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:13px}.weather-head small{color:var(--lime);font-size:.6rem;font-weight:800;letter-spacing:.12em}.weather-head h3{margin:3px 0 0;font-size:1rem}.weather-head>span{color:var(--muted);font-size:.62rem}.weather-days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.weather-day{display:grid;gap:3px;text-align:center;padding:9px 4px;border:1px solid #20342d;border-radius:11px;background:#0b1714}.weather-day b{font-size:.7rem}.weather-day small,.weather-day span{color:var(--muted);font-size:.57rem}.weather-day strong{font-family:Manrope;font-size:1.05rem;color:#edf7f2}.weather-state,.weather-note{color:var(--muted);font-size:.7rem;line-height:1.4}.weather-note{margin:11px 0 0}.weather-state{margin:8px 0}@media(max-width:420px){.weather-days{gap:4px}.weather-day{padding:8px 2px}.weather-day strong{font-size:.92rem}.weather-day small,.weather-day span{font-size:.52rem}}
 
 .weather-range{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}.weather-range label{margin:0;gap:5px;font-size:.65rem}.weather-range input{padding:9px 8px;color-scheme:dark}.weather-range button{grid-column:1/-1;border:0;border-radius:10px;padding:10px;background:var(--lime);color:#07110f;font-weight:800;cursor:pointer}.weather-range button:disabled{opacity:.6;cursor:wait}.weather-days{overflow-x:auto;grid-template-columns:repeat(auto-fit,minmax(72px,1fr))}.weather-day.weather-alert{border-color:#ff8a4c88;background:#ff8a4c0d}.weather-day em{display:flex;align-items:center;justify-content:center;gap:3px;color:#ffb38b;font-style:normal;font-size:.52rem;line-height:1.2;margin-top:3px}.weather-day em svg{width:10px;height:10px;flex:none}.weather-warning{display:flex;gap:9px;margin-top:12px;padding:10px;border:1px solid #ff8a4c66;border-radius:10px;background:#ff8a4c0c}.weather-warning>svg{width:17px;color:var(--orange);flex:none}.weather-warning div{display:grid;gap:2px}.weather-warning b{font-size:.7rem;color:#ffd0b6}.weather-warning span{font-size:.62rem;line-height:1.35;color:#bca89e}.weather-error{color:#ffaaa5}@media(max-width:420px){.weather-range{grid-template-columns:1fr}.weather-range button{grid-column:1}.weather-days{grid-template-columns:repeat(auto-fit,minmax(68px,1fr))}}
+header .emc-logo {
+  display: block;
+  flex: none;
+  width: clamp(54px, 18vw, 90px);
+  height: auto;
+  aspect-ratio: 90 / 34;
+  object-fit: cover;
+  object-position: 50% 47%;
+  background: #fff;
+  border-radius: 4px;
+}
+
+@media (max-width: 720px) {
+  header, header .brand { gap: 6px; }
+}
